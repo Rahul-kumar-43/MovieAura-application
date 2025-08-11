@@ -1,0 +1,30 @@
+.hero{
+    position: relative;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.hero-img{
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+    mask-image: linear-gradient(to right, transparent, black 75%);
+    -webkit-mask-image: linear-gradient(to right, transparent, black 75%);
+}
+.hero-caption{
+    position: absolute;
+    bottom: 10%;
+    left: 6%;
+    max-width: 50%;
+}
+.hero-caption img{
+    width: 90%;
+    max-width: 420px;
+    margin-bottom: 30px;
+}
+.hero-caption p{
+    font-size: 17px;
+    font-weight: 500;
+    line-height: 1.4;
+}
